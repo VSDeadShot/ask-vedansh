@@ -55,27 +55,27 @@ export const site = {
       {
         name: "Flashcards",
         line: "A Java and Spring Boot interview prep app with an Android client, live on Render.",
-        href: GITHUB,
+        href: `${GITHUB}/interview-flashcards`,
       },
       {
         name: "Macro Tracker",
         line: "Snap a photo of your meal and get the macros. A Next.js app with Gemini Vision and Supabase.",
-        href: GITHUB,
+        href: `${GITHUB}/macro-tracker`,
       },
       {
         name: "Task Scheduler",
         line: "A multi-threaded thread pool library in C++, tested with ThreadSanitizer.",
-        href: GITHUB,
+        href: `${GITHUB}/task-scheduler`,
       },
       {
         name: "After-Build Quiz",
         line: "A Claude Code plugin that quizzes me on the code I just shipped.",
-        href: GITHUB,
+        href: `${GITHUB}/after-build-quiz`,
       },
       {
         name: "Commit Gen",
         line: "An AI commit message CLI published on npm that works with Gemini or local Ollama.",
-        href: GITHUB,
+        href: `${GITHUB}/commit-gen`,
       },
     ]),
   },
